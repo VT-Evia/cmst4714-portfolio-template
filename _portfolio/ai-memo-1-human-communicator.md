@@ -1,10 +1,10 @@
 ---
-title: "AI Analysis Memo 1: What a Human Communicator Brings"
-excerpt: "A landscape analysis memo making the case for the human communicator in an AI-shaped hiring market."
+title: "TKE President: St. Jude Fundraising Campaign - Breaking Records!"
+excerpt: "Led Virginia Tech's TKE chapter to the #1 fundraising total of any TKE chapter nationally for St. Jude."
 collection: portfolio
-course: "CMST 4714: The Human Communicator in an Era of AI"
-term: "Fall 2026"
-date: 2026-09-02
+course: "Tau Kappa Epsilon, Virginia Tech"
+term: "Spring 2025"
+date: 2025-04-13
 ---
 
 <!-- ============================================================ -->
@@ -12,51 +12,29 @@ date: 2026-09-02
 <!-- WITH YOUR OWN PROJECT CONTENT.                               -->
 <!-- ============================================================ -->
 
-**Assignment:** AI Analysis Memo 1 — Landscape Analysis
-**Submitted:** September 2, 2026
-**Audience:** Hiring manager, mid-size communications agency
+**Assignment:** St. Jude Fundraising Campaign
+**Submitted:** April 13, 2025
+**Audience:** Virginia Tech Community
 
 ---
 
 **TO:** Search Committee, Communications Associate Position
-**FROM:** Robin Hokie
-**DATE:** September 2, 2026
-**RE:** Why hire a human communicator in 2026
+**FROM:** Matthew Korbin
+**DATE:** December 2, 2026
+**RE:** TKE St. Jude Fundraiser at Virginia Tech
 
-The question is fair: your agency can generate a first draft in under thirty seconds.
-Why pay a communicator to do what a language model does faster and cheaper?
+When I became president of TKE at Virginia Tech, I wanted our chapter to be known for something bigger than anyone else in the country. We already had raised a tremendous amount of money but I wanted to push past the threshold we already had. 
 
-Here is my answer, written before I have the theoretical vocabulary this course will
-give me, from what I know now.
+Our chapter raised $288,000+ for St. Jude Children's Research Hospital in one week, the most of any chapter in the country. I led the campaign, and I took it personally. Every dollar went to kids and families who are going through something much harder than anything I've faced. 
 
-A language model produces text that is statistically appropriate to a context. It is
-very good at this. But appropriate and *right* are not the same thing. When I wrote the
-housing equity guide for the Blacksburg coalition, the challenge was not producing
-grammatically correct sentences about Section 8 eligibility. The challenge was earning
-the trust of readers who had concrete, historical reasons to distrust any official
-document, and writing in a way that neither condescended nor omitted. That is not an
-optimization problem. It is a relational and ethical judgment, and it required knowing
-the community, not just the subject.
-
-I am also making an argument this agency is not yet making to your clients: that the
-provenance of content matters. That an audience increasingly wants to know whether they
-are reading a person or a system, and that the answer changes what the content means to
-them. A communicator who can articulate that argument, and build a workflow that makes
-the distinction legible, is worth hiring now — before your clients start asking for it.
-
-I am not arguing against AI tools. I use them and will continue to. I am arguing that
-the communicator who uses them well, and knows when not to, is the one worth hiring.
-
+https://fsl.vt.edu/Newsletters/0925/tke-st-jude-award.html
 ---
 
-**Reflection** *(added for portfolio)*
+**Reflection**
 
-Looking back at this memo from late November, I can see what I was gesturing at but did
-not yet have language for. The "provenance" argument is the *intentio auctoris* problem:
-does the reader know whose intentions shaped this content? The "relational and ethical
-judgment" is what Escarpit means when he says information requires a conscious, free
-observer — the writer brings a stake to the text that the model cannot. I had the
-intuitions. The theory sharpened them.
+I learned that being a leader isn't about the title. It's about caring enough to keep showing up for your people and for the cause. What I'll remember most isn't the number. It's watching my brothers care about something bigger than themselves, coming together as one, and putting real work into it. Every story you hear from parents or past patients puts your whole life into perspective. That is what kept us motivated every day to make a real difference
+
+
 
 <!-- ============================================================ -->
 <!-- END OF EXAMPLE.                                              -->
